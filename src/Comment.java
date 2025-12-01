@@ -1,0 +1,1 @@
+public record Comment(User user, String content) { }

@@ -1,0 +1,1 @@
+public enum FriendRequestStatus { PENDING, ACCEPTED, DECLINED, CANCELED }
